@@ -2,7 +2,7 @@
  "meta": {
   "titulo": "Tabelão Graal",
   "slogan": "Quem compara, vende Graal!",
-  "referencia": "Novembro/2026",
+  "referencia": "Dezembro/2026",
   "atualizado_em": "01/12/2026",
   "comissao_pf": "2,5%",
   "comissao_pj": "4,0%",
@@ -18,7 +18,7 @@
    "pf": "3,5%",
    "pj": "5,0%",
    "desconto": "",
-   "validade": "30/11/2026",
+   "validade": "31/12/2026",
    "observacao": "Unidades destacadas em verde na tabela"
   },
   {
@@ -26,7 +26,7 @@
    "pf": "4,0%",
    "pj": "5,5%",
    "desconto": "R$ 40.000",
-   "validade": "30/11/2026",
+   "validade": "31/12/2026",
    "observacao": "Válido para vendas no modo associativo"
   },
   {
@@ -34,7 +34,7 @@
    "pf": "4,0%",
    "pj": "5,5%",
    "desconto": "R$ 70.000",
-   "validade": "30/11/2026",
+   "validade": "31/12/2026",
    "observacao": "Válido para vendas no modo associativo"
   },
   {
@@ -42,7 +42,7 @@
    "pf": "4,0%",
    "pj": "5,5%",
    "desconto": "R$ 20.000",
-   "validade": "30/11/2026",
+   "validade": "31/12/2026",
    "observacao": "Válido para vendas no modo associativo"
   }
  ],
