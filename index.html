@@ -83,6 +83,7 @@ a { color: inherit; }
 .inc-col .perk small { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; margin-top: 2px; }
 .inc-col .perk.deal { background: var(--red); }
 .inc-col .perk.promo { background: var(--green); }
+.inc-col .perk.none { visibility: hidden; }
 .inc-col .money { font-size: clamp(24px, 3.2vw, 30px); font-weight: 800; line-height: 1; }
 .inc-col .note { font-size: 13px; font-weight: 700; margin-top: 8px; }
 
@@ -488,7 +489,7 @@ footer { color: var(--muted); font-size: 12px; padding: 24px 0 40px; text-align:
         const val = n >= 1000 ? "R$ " + (n / 1000).toLocaleString("pt-BR", { maximumFractionDigits: 1 }) + " MIL" : esc(i.desconto || "");
         const perk = i.desconto
           ? `<div class="perk deal"><b>+ ${val}</b><small>de desconto</small></div>`
-          : `<div class="perk promo"><b>+ PROMOÇÃO</b><small>preço especial</small></div>`;
+          : `<div class="perk none" aria-hidden="true"></div>`;
         return `<div class="inc-col">
           <div class="lg">${p.logo ? `<img src="logos/${esc(p.logo)}.png" alt="${esc(i.empreendimento)}">` : `<b>${esc(i.empreendimento)}</b>`}</div>
           <div class="rates"><div class="rate num">${esc(i.pf)} PF</div><div class="rate num">${esc(i.pj)} PJ</div></div>

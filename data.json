@@ -19,7 +19,7 @@
    "pj": "5,0%",
    "desconto": "",
    "validade": "31/12/2026",
-   "observacao": "Unidades destacadas em verde na tabela"
+   "observacao": ""
   },
   {
    "empreendimento": "Vista 553",
@@ -491,7 +491,7 @@
    "49 m² · closet",
    "com vaga",
    "esgotado",
-   true,
+   false,
    ""
   ],
   [
@@ -721,7 +721,7 @@
    "40 m²",
    "com vaga",
    340000,
-   true,
+   false,
    ""
   ],
   [
@@ -971,7 +971,7 @@
    "65 m² · suíte",
    "com vaga",
    510000,
-   true,
+   false,
    ""
   ],
   [
