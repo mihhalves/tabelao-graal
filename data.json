@@ -3,7 +3,7 @@
   "titulo": "Tabelão Graal",
   "slogan": "Quem compara, vende Graal!",
   "referencia": "Dezembro/2026",
-  "atualizado_em": "01/12/2026",
+  "atualizado_em": "02/12/2026",
   "comissao_pf": "2,5%",
   "comissao_pj": "4,0%",
   "comissao_extra": "+ Prêmio",
@@ -73,7 +73,7 @@
    "endereco": "R. Botuporã, 507 – Vila Brasil",
    "referencia": "A 500 m da Estação Dom Bosco",
    "stand": "R. Italina, 285 – Itaquera",
-   "meta": true,
+   "meta": false,
    "drive": "https://drive.google.com/drive/folders/1HgYX6tO9YZCb0BUehlLs68V6cWMtMHjh",
    "logo": "hug-serenity"
   },
