@@ -185,7 +185,9 @@ a { color: inherit; }
 .coord th { background: var(--coord); color: #fff; padding: 9px 8px; font-size: 14px; font-weight: 700; }
 .coord th:nth-child(2) { font-weight: 400; }
 .coord td { background: var(--cell); padding: 7px 8px; text-align: center; font-size: 13.5px; }
-.coord td.st { font-size: 16px; font-weight: 700; background: #e7e7e7; }
+.coord td.st { font-size: 16px; font-weight: 700; }
+.coord tr.za td { background: #f5f5f5; }
+.coord tr.zb td { background: #dedede; }
 .coord td.tel { white-space: nowrap; }
 .coord td.nm { font-weight: 700; }
 .coord a { color: var(--ink); text-decoration: none; border-bottom: 1px dotted #999; }
@@ -584,9 +586,9 @@ footer { color: var(--muted); font-size: 12px; padding: 24px 0 40px; text-align:
     const stands = [];
     D.coordenadores.filter((c) => String(c[2] || "").replace(/\D/g, "").length >= 10).forEach((c) => { let s = stands.find((x) => x.n === c[0]); if (!s) { s = { n: c[0], p: [] }; stands.push(s); } s.p.push(c); });
     let rows = `<thead><tr><th>Stand de Vendas</th><th>Coordenador(a)</th><th>Telefone</th></tr></thead><tbody>`;
-    stands.forEach((s) => s.p.forEach((c, i) => {
+    stands.forEach((s, si) => s.p.forEach((c, i) => {
       const digits = String(c[2]).replace(/\D/g, "");
-      rows += `<tr>${i === 0 ? `<td class="st" rowspan="${s.p.length}">${esc(s.n)}</td>` : ""}<td class="nm">${esc(c[1])}</td><td class="num tel"><a href="https://wa.me/55${digits}">${esc(c[2])}</a></td></tr>`;
+      rows += `<tr class="${si % 2 ? "zb" : "za"}">${i === 0 ? `<td class="st" rowspan="${s.p.length}">${esc(s.n)}</td>` : ""}<td class="nm">${esc(c[1])}</td><td class="num tel"><a href="https://wa.me/55${digits}">${esc(c[2])}</a></td></tr>`;
     }));
     $("coord").innerHTML = rows + "</tbody>";
 
