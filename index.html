@@ -291,125 +291,36 @@ footer { color: var(--muted); font-size: 12px; padding: 24px 0 40px; text-align:
   .deal-bar { font-size: 18px; padding: 4px; }
 }
 
-/* ===== Feirão de Oportunidades Graal (temporário: some sozinho depois de 13/12/2026) ===== */
-.fe { --fy: #ffd21f; --fo: #f39a12; --fg: #384d20; --fk: #1f1f1f;
-  position: relative; overflow: hidden; color: var(--fk); padding: 26px 0 0;
+/* ===== Feirão de Oportunidades Graal: chamada (some sozinha depois de 13/12/2026) ===== */
+.fe { padding: 18px 0 0; }
+.fe-cta { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 22px; padding: 16px 22px; border-radius: 16px; color: #1f1f1f; text-decoration: none; box-shadow: 0 8px 20px rgba(236,124,11,.25);
   background:
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='104' viewBox='0 0 120 104'%3E%3Cg fill='%23fff' fill-opacity='.10'%3E%3Cpath d='M0 104 30 52 60 104z'/%3E%3Cpath d='M60 52 90 0 120 52z'/%3E%3C/g%3E%3Cg fill='none' stroke='%23fff' stroke-opacity='.22' stroke-width='2'%3E%3Cpath d='M64 100 90 56 116 100z'/%3E%3Cpath d='M4 48 30 4 56 48z'/%3E%3C/g%3E%3C/svg%3E") 0 0 / 120px 104px,
-    linear-gradient(160deg, #fbb326 0%, #f39a12 45%, #ec7c0b 100%); }
-.fe .wrap { position: relative; z-index: 1; }
-.fe-top { display: grid; grid-template-columns: 300px 1fr; gap: 28px; align-items: center; }
-.fe-selo { width: 100%; height: auto; display: block; filter: drop-shadow(0 6px 14px rgba(0,0,0,.18)); }
-.fe-bar { background: var(--fk); color: var(--fy); transform: rotate(-1.6deg); border-radius: 10px; padding: 14px 22px 16px; box-shadow: 0 8px 20px rgba(0,0,0,.22); }
-.fe-bar .k { font-style: italic; font-weight: 900; font-size: clamp(20px, 3vw, 34px); line-height: 1; letter-spacing: -.3px; }
-.fe-bar .big { display: flex; align-items: baseline; gap: 12px; color: #fff; margin-top: 8px; flex-wrap: wrap; }
-.fe-bar .big b { font-style: italic; font-weight: 900; font-size: clamp(44px, 7vw, 76px); line-height: .9; color: var(--fy); letter-spacing: -1.5px; }
-.fe-bar .big span { font-style: italic; font-weight: 800; font-size: clamp(14px, 1.8vw, 19px); line-height: 1.15; text-transform: uppercase; }
-.fe-when { display: inline-flex; align-items: baseline; gap: 10px; margin: 16px 0 0 10px; background: var(--fy); border-radius: 999px; padding: 8px 20px; transform: rotate(-1.6deg); box-shadow: 0 4px 0 rgba(0,0,0,.12); }
-.fe-when b { font-style: italic; font-weight: 900; font-size: clamp(22px, 3vw, 30px); line-height: 1; }
-.fe-when span { font-weight: 800; font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase; }
-.fe-info { display: grid; grid-template-columns: 1fr; gap: 12px; margin-top: 18px; }
-.fe-card { display: flex; align-items: center; gap: 12px; background: #fff; border-radius: 14px; padding: 12px 16px; color: var(--fk); text-decoration: none; box-shadow: 0 4px 12px rgba(0,0,0,.10); }
-.fe-card .ic { flex: none; width: 40px; height: 40px; border-radius: 10px; display: grid; place-items: center; background: var(--fo); color: #fff; }
-.fe-card .ic.wa { background: #25d366; }
-.fe-card b { display: block; font-size: 15px; font-weight: 800; line-height: 1.2; }
-.fe-card small { display: block; font-size: 12.5px; color: #555; line-height: 1.3; margin-top: 2px; }
-.fe-h { display: inline-block; font-style: italic; font-weight: 900; text-transform: uppercase; font-size: clamp(16px, 2.2vw, 21px); padding: 7px 18px; border-radius: 999px; transform: rotate(-1.6deg); }
-.fe-h.red { background: #e3262c; color: #fff; box-shadow: 0 4px 0 rgba(0,0,0,.15); }
-.fe-h.dark { background: var(--fk); color: var(--fy); }
-.fe-imob { margin-top: 30px; }
-.fe-imob .fe-h { margin-left: 6px; }
-.fe-perks { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 14px; }
-.fe-perk { background: #fffaf2; border-radius: 16px; padding: 18px 12px 16px; text-align: center; box-shadow: 0 6px 16px rgba(0,0,0,.12); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; }
-.fe-perk .ic { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; background: #ffe7c2; color: #e46f00; margin-bottom: 4px; }
-.fe-perk .t { font-size: 14px; font-weight: 700; line-height: 1.2; }
-.fe-perk .v { font-style: italic; font-weight: 900; font-size: clamp(30px, 3.6vw, 40px); line-height: 1; letter-spacing: -.8px; }
-.fe-perk .n { font-size: 11.5px; font-weight: 600; color: #6a6a6a; line-height: 1.25; }
-.fe-perk.hl { background: linear-gradient(180deg, #ffe14d, #ffc400); }
-.fe-perk.hl .ic { background: rgba(255,255,255,.55); }
-.fe-perk.hl .n { color: #5a4600; }
-.fe-cli { margin-top: 30px; background: var(--fy); padding: 22px 0 20px; text-align: center; clip-path: polygon(0 14px, 100% 0, 100% 100%, 0 100%); }
-.fe-cli .fe-h { margin-top: 6px; }
-.fe-offers { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-top: 16px; }
-.fe-offer { display: flex; flex-direction: column; justify-content: center; gap: 2px; padding: 4px 8px; border-left: 3px solid rgba(0,0,0,.14); }
-.fe-offer:first-child { border-left: 0; }
-.fe-offer small { font-size: 12px; font-weight: 800; letter-spacing: .8px; text-transform: uppercase; }
-.fe-offer b { font-style: italic; font-weight: 900; font-size: clamp(24px, 3vw, 34px); line-height: 1.05; letter-spacing: -.6px; }
-.fe-offer span { font-size: 12.5px; font-weight: 700; }
-.fe-mcmv { margin-top: 14px; font-size: 13px; font-weight: 700; letter-spacing: .3px; }
-.fe-zones { background: var(--fg); color: #fff; text-align: center; padding: 12px 16px; font-size: 13.5px; line-height: 1.6; }
-.fe-zones b { color: var(--fy); font-style: italic; font-weight: 900; letter-spacing: .3px; margin-right: 4px; }
-.fe-zones .sep { opacity: .45; margin: 0 10px; }
-.fe-foot { background: var(--fk); color: #cfcfcf; font-size: 11px; line-height: 1.5; padding: 12px 0 14px; text-align: center; }
-.fe-foot p { max-width: 980px; margin: 0 auto; padding: 0 16px; }
+    linear-gradient(160deg, #fbb326 0%, #f39a12 45%, #ec7c0b 100%); transition: transform .2s, box-shadow .2s; }
+.fe-cta:hover { transform: translateY(-2px); box-shadow: 0 12px 26px rgba(236,124,11,.35); }
+.fe-cta img { width: 120px; height: auto; display: block; filter: drop-shadow(0 4px 8px rgba(0,0,0,.18)); }
+.fe-cta small { display: inline-block; background: #1f1f1f; color: #ffd21f; font-size: 12px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; padding: 4px 12px; border-radius: 999px; }
+.fe-cta b { display: block; font-style: italic; font-weight: 900; font-size: clamp(20px, 2.6vw, 28px); line-height: 1.05; margin-top: 8px; letter-spacing: -.3px; }
+.fe-cta span.d { display: block; font-size: 14px; font-weight: 700; margin-top: 4px; }
+.fe-cta .go { background: #1f1f1f; color: #ffd21f; font-weight: 800; font-size: 15px; padding: 14px 22px; border-radius: 999px; white-space: nowrap; box-shadow: 0 4px 0 rgba(0,0,0,.15); }
 @media screen and (max-width: 760px) {
-  .fe { padding-top: 18px; }
-  .fe-top { grid-template-columns: 1fr; gap: 14px; justify-items: center; }
-  .fe-selo { width: 180px; }
-  .fe-main { width: 100%; text-align: center; }
-  .fe-bar { padding: 12px 14px 14px; }
-  .fe-bar .big { justify-content: center; gap: 8px; }
-  .fe-when { margin-left: 0; flex-direction: column; align-items: center; gap: 3px; border-radius: 18px; padding: 9px 26px; }
-  .fe-when b { white-space: nowrap; font-size: 28px; }
-  .fe-when span { font-size: 11.5px; }
-  .fe-bar .big span br { display: none; }
-  .fe-bar .k { font-size: 19px; }
-  .fe-info { grid-template-columns: 1fr; text-align: left; }
-  .fe-imob { text-align: center; }
-  .fe-perks { grid-template-columns: 1fr 1fr; gap: 10px; }
-  .fe-perk { padding: 14px 8px; }
-  .fe-perk .t { font-size: 12.5px; }
-  .fe-offers { grid-template-columns: 1fr 1fr; gap: 14px 6px; }
-  .fe-offer:nth-child(3) { border-left: 0; }
-  .fe-foot { font-size: 10px; }
-  .fe-mcmv { font-size: 12px; }
-  .fe-zones { font-size: 12.5px; }
-  .fe-zones .sep { display: block; height: 0; overflow: hidden; margin: 0; }
+  .fe-cta { grid-template-columns: 84px 1fr; gap: 12px 14px; padding: 14px; }
+  .fe-cta img { width: 84px; }
+  .fe-cta small { font-size: 9.5px; letter-spacing: .3px; padding: 3px 9px; white-space: nowrap; }
+  .fe-cta span.d { font-size: 12.5px; }
+  .fe-cta .go { grid-column: 1 / -1; text-align: center; font-size: 14px; padding: 12px 16px; }
 }
 </style>
 </head>
 <body>
 <section class="fe" id="feirao" aria-label="Feirão de Oportunidades Graal" data-ate="2026-12-13">
   <div class="wrap">
-    <div class="fe-top">
-      <img class="fe-selo" src="logos/feirao-selo.png" alt="Graal – Dê um Graal na sua vida! Feirão de Oportunidades · Minha Casa Minha Vida · Caixa">
-      <div class="fe-main">
-        <div class="fe-bar">
-          <div class="k">FEIRÃO DE OPORTUNIDADES GRAAL</div>
-          <div class="big"><span>Unidades <br>a partir de</span><b>R$ 199 MIL</b></div>
-        </div>
-        <div class="fe-when"><span>Somente nos dias</span><b>12 E 13/12</b><span>sábado e domingo</span></div>
-        <div class="fe-info">
-          <div class="fe-card"><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></span><div><b>Estacionamento do Shopping Metrô Itaquera</b><small>Tenda no estacionamento, em frente à saída do Poupatempo</small></div></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="fe-imob">
-      <span class="fe-h red">Para imobiliárias parceiras</span>
-      <div class="fe-perks">
-        <div class="fe-perk"><span class="ic"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M18 3V2H6v1H2v3a4 4 0 0 0 4 4h.3A6 6 0 0 0 11 13.9V17H8v3h8v-3h-3v-3.1A6 6 0 0 0 17.7 10H18a4 4 0 0 0 4-4V3h-4zM4 6V5h2v3a2 2 0 0 1-2-2zm16 0a2 2 0 0 1-2 2V5h2v1z"/></svg></span><span class="t">Imobiliária campeã de vendas</span><span class="v">R$ 4 mil</span><span class="n">mais vendas no Feirão</span></div>
-        <div class="fe-perk"><span class="ic"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm8 0a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM9 13c-3.3 0-7 1.7-7 4v3h14v-3c0-2.3-3.7-4-7-4zm8 0c-.5 0-1 0-1.5.1 1.5.9 2.5 2.2 2.5 3.9v3h5v-3c0-2.2-3.4-4-6-4z"/></svg></span><span class="t">Campeã de visitas</span><span class="v">R$ 2 mil</span><span class="n">mais clientes com check-in</span></div>
-        <div class="fe-perk"><span class="ic"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 15.9V19h-2v-1.1c-1.7-.3-3-1.4-3.1-3h2c.1.9.8 1.4 2.1 1.4 1.3 0 1.9-.6 1.9-1.3 0-.7-.5-1.1-2.2-1.5-2-.5-3.4-1.2-3.4-3 0-1.4 1.1-2.5 2.7-2.8V6.5h2v1.2c1.6.4 2.5 1.5 2.6 2.9h-2c-.1-.8-.6-1.3-1.7-1.3-1.1 0-1.7.5-1.7 1.2 0 .6.5 1 2.1 1.4 1.7.4 3.5 1.1 3.5 3.1 0 1.5-1.1 2.6-2.8 2.9z"/></svg></span><span class="t">Comissão antecipada</span><span class="v">50%</span><span class="n">nos empreendimentos sem repasse</span></div>
-        <div class="fe-perk hl"><span class="ic"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M16 1H8a3 3 0 0 0-3 3v16a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3V4a3 3 0 0 0-3-3zm-4 20a1.3 1.3 0 1 1 0-2.6 1.3 1.3 0 0 1 0 2.6zm5-4H7V4h10v13z"/></svg></span><span class="t">A cada 10 vendas ganha</span><span class="v">1 iPhone</span><span class="n">vendas feitas no Feirão</span></div>
-      </div>
-    </div>
+    <a class="fe-cta" id="feiraoLink" href="https://francaparcerias.com.br/feirao/" target="_blank" rel="noopener">
+      <img src="logos/feirao-selo.png" alt="Dê um Graal na sua vida! Feirão de Oportunidades">
+      <div><small>12 e 13/12 · Shopping Metrô Itaquera</small><b>Feirão de Oportunidades Graal</b><span class="d">Até R$ 125 mil de desconto · unidades a partir de R$ 199 mil</span></div>
+      <span class="go">Confira as condições do Feirão →</span>
+    </a>
   </div>
-
-  <div class="fe-cli">
-    <div class="wrap">
-      <span class="fe-h dark">Para o seu cliente</span>
-      <div class="fe-offers">
-        <div class="fe-offer"><small>Apês a partir de</small><b>R$ 199 mil</b><span>1, 2 e 3 dormitórios</span></div>
-        <div class="fe-offer"><small>Descontos de até</small><b>R$ 125 mil</b><span>sobre a tabela vigente</span></div>
-        <div class="fe-offer"><small>Entrada em até</small><b>60x</b><span>conforme empreendimento</span></div>
-        <div class="fe-offer"><small>Mais de</small><b>130 unidades</b><span>em todos os empreendimentos</span></div>
-      </div>
-      <div class="fe-mcmv">Sua chance para sair do aluguel · Minha Casa Minha Vida · Caixa</div>
-    </div>
-  </div>
-
-  <div class="fe-zones"><b>ZONA LESTE</b> Itaquera · Vila Prudente · Vila Matilde · Patriarca · Parque do Carmo · Cidade Tiradentes<span class="sep">|</span><b>ZONA NORTE</b> Santana · Freguesia do Ó</div>
 </section>
 <header class="cover">
   <div class="wrap">
@@ -450,7 +361,7 @@ footer { color: var(--muted); font-size: 12px; padding: 24px 0 40px; text-align:
   const raw = el.textContent.trim();
   const load = raw.startsWith("{") ? Promise.resolve(JSON.parse(raw))
     : fetch("./data.json", { cache: "no-store" }).then((r) => { if (!r.ok) throw new Error("data"); return r.json(); });
-  (function () { const f = document.getElementById("feirao"); if (f && new Date() > new Date(f.dataset.ate + "T23:59:59-03:00")) f.remove(); })();
+  (function () { const f = document.getElementById("feirao"); if (f && new Date() > new Date(f.dataset.ate + "T23:59:59-03:00")) f.remove(); const fl = document.getElementById("feiraoLink"); if (fl && /francaparcerias\.com\.br$/.test(location.hostname)) { fl.removeAttribute("target"); fl.setAttribute("href", "/feirao/"); } })();
   load.then(init).catch(() => {
     document.getElementById("list").innerHTML = '<p style="text-align:center;padding:40px">Não foi possível carregar a tabela agora. Recarregue a página.</p>';
   });
