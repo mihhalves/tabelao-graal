@@ -321,7 +321,7 @@ footer { color: var(--muted); font-size: 12px; padding: 24px 0 40px; text-align:
 <body>
 <section class="fe" id="feirao" aria-label="Feirão de Oportunidades Graal" data-ate="2026-12-13">
   <div class="wrap">
-    <a class="fe-cta" id="feiraoLink" href="https://francaparcerias.com.br/feirao/" target="_blank" rel="noopener">
+    <a class="fe-cta" id="feiraoLink" href="https://francaparcerias.com.br/feirao/guia/" target="_blank" rel="noopener">
       <img src="logos/feirao-selo.png" alt="Dê um Graal na sua vida! Feirão de Oportunidades">
       <div><small>12 e 13/12 · Shopping Metrô Itaquera</small><b>Feirão de Oportunidades Graal</b><span class="d"><span class="bx"><em>Descontos de até</em><strong>R$ 125 MIL</strong></span><span class="bx"><em>Unidades a partir de</em><strong>R$ 199 MIL</strong></span></span></div>
       <span class="go">Confira as condições do Feirão →</span>
@@ -367,7 +367,7 @@ footer { color: var(--muted); font-size: 12px; padding: 24px 0 40px; text-align:
   const raw = el.textContent.trim();
   const load = raw.startsWith("{") ? Promise.resolve(JSON.parse(raw))
     : fetch("./data.json", { cache: "no-store" }).then((r) => { if (!r.ok) throw new Error("data"); return r.json(); });
-  (function () { const f = document.getElementById("feirao"); if (f && new Date() > new Date(f.dataset.ate + "T23:59:59-03:00")) f.remove(); const fl = document.getElementById("feiraoLink"); if (fl && /francaparcerias\.com\.br$/.test(location.hostname)) { fl.removeAttribute("target"); fl.setAttribute("href", "/feirao/"); } })();
+  (function () { const f = document.getElementById("feirao"); if (f && new Date() > new Date(f.dataset.ate + "T23:59:59-03:00")) f.remove(); const fl = document.getElementById("feiraoLink"); if (fl && /francaparcerias\.com\.br$/.test(location.hostname)) { fl.removeAttribute("target"); fl.setAttribute("href", "/feirao/guia/"); } })();
   load.then(init).catch(() => {
     document.getElementById("list").innerHTML = '<p style="text-align:center;padding:40px">Não foi possível carregar a tabela agora. Recarregue a página.</p>';
   });
