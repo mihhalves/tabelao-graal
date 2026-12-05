@@ -367,12 +367,16 @@ footer { color: var(--muted); font-size: 12px; padding: 24px 0 40px; text-align:
   .fe-zones .sep { display: block; height: 0; overflow: hidden; margin: 0; }
 }
 .fe-go { display: inline-flex; align-items: center; gap: 10px; margin-top: 18px; background: #1f1f1f; color: #ffd21f; font-weight: 800; font-size: 16px; padding: 15px 28px; border-radius: 999px; text-decoration: none; box-shadow: 0 6px 16px rgba(0,0,0,.22); transition: transform .2s; }
+.fe-band { display: flex; align-items: center; justify-content: center; gap: 12px; margin: -26px 0 22px; padding: 12px 16px; background: #1f1f1f; color: #ffd21f; text-decoration: none; font-style: italic; font-weight: 900; font-size: 17px; text-transform: uppercase; letter-spacing: .2px; box-shadow: 0 4px 12px rgba(0,0,0,.18); }
+.fe-band b { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: #ffd21f; color: #1f1f1f; font-style: normal; font-size: 16px; flex: none; }
+.fe-band:hover span { text-decoration: underline; text-underline-offset: 4px; }
 .fe-go:hover { transform: translateY(-2px); }
-@media screen and (max-width: 760px) { .fe-go { font-size: 14px; padding: 13px 18px; } }
+@media screen and (max-width: 760px) { .fe-band { margin: -18px 0 16px; font-size: 13px; padding: 10px 12px; gap: 8px; text-align: center; } .fe-band b { width: 24px; height: 24px; font-size: 14px; } .fe-go { font-size: 14px; padding: 13px 18px; } }
 </style>
 </head>
 <body>
 <section class="fe" id="feirao" aria-label="Feirão de Oportunidades Graal" data-ate="2026-12-13">
+  <a class="fe-band fe-guia" href="https://francaparcerias.com.br/feirao/guia/" target="_blank" rel="noopener"><span>Conheça os empreendimentos e as unidades do Feirão</span><b>→</b></a>
   <div class="wrap">
     <div class="fe-top">
       <img class="fe-selo" src="logos/feirao-selo.png" alt="Graal – Dê um Graal na sua vida! Feirão de Oportunidades · Minha Casa Minha Vida · Caixa">
@@ -409,7 +413,7 @@ footer { color: var(--muted); font-size: 12px; padding: 24px 0 40px; text-align:
         <div class="fe-offer"><small>Mais de</small><b>130 unidades</b><span>em todos os empreendimentos</span></div>
       </div>
       <div class="fe-mcmv">Sua chance para sair do aluguel · Minha Casa Minha Vida · Caixa</div>
-      <a class="fe-go" id="feiraoLink" href="https://francaparcerias.com.br/feirao/guia/" target="_blank" rel="noopener">Conheça os empreendimentos e as unidades do Feirão →</a>
+      <a class="fe-go fe-guia" id="feiraoLink" href="https://francaparcerias.com.br/feirao/guia/" target="_blank" rel="noopener">Conheça os empreendimentos e as unidades do Feirão →</a>
     </div>
   </div>
 
@@ -454,7 +458,7 @@ footer { color: var(--muted); font-size: 12px; padding: 24px 0 40px; text-align:
   const raw = el.textContent.trim();
   const load = raw.startsWith("{") ? Promise.resolve(JSON.parse(raw))
     : fetch("./data.json", { cache: "no-store" }).then((r) => { if (!r.ok) throw new Error("data"); return r.json(); });
-  (function () { const f = document.getElementById("feirao"); if (f && new Date() > new Date(f.dataset.ate + "T23:59:59-03:00")) f.remove(); const fl = document.getElementById("feiraoLink"); if (fl && /francaparcerias\.com\.br$/.test(location.hostname)) { fl.removeAttribute("target"); fl.setAttribute("href", "/feirao/guia/"); } })();
+  (function () { const f = document.getElementById("feirao"); if (f && new Date() > new Date(f.dataset.ate + "T23:59:59-03:00")) f.remove(); if (/francaparcerias\.com\.br$/.test(location.hostname)) document.querySelectorAll(".fe-guia").forEach((fl) => { fl.removeAttribute("target"); fl.setAttribute("href", "/feirao/guia/"); }); })();
   load.then(init).catch(() => {
     document.getElementById("list").innerHTML = '<p style="text-align:center;padding:40px">Não foi possível carregar a tabela agora. Recarregue a página.</p>';
   });
